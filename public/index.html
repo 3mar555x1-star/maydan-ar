@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07131d">
+  <meta name="description" content="ميدان AR — تجربة تفاعلية تجريبية للأهداف الضوئية الافتراضية.">
+  <title>ميدان AR</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="ميدان">
+        <span class="brand-mark">م</span>
+        <span>ميدان <small>AR</small></span>
+      </a>
+      <span class="status"><i></i> نسخة تجريبية</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">تجربة تفاعلية جديدة</div>
+      <h1>استعد للتحدّي<br><em>في ميدانك</em></h1>
+      <p>اختبر سرعتك وتركيزك في تحدّي الأهداف الضوئية الافتراضية.</p>
+      <a class="start-link" href="#challenge">ابدأ التجربة <span>←</span></a>
+    </section>
+
+    <section class="challenge" id="challenge" aria-labelledby="challenge-title">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">التحدّي الأول</span>
+          <h2 id="challenge-title">اجمع الأهداف</h2>
+        </div>
+        <span class="round-tag">30 ثانية</span>
+      </div>
+      <div class="stats">
+        <div><span>النقاط</span><strong id="score">0</strong></div>
+        <div><span>الوقت</span><strong id="time">30</strong></div>
+        <div><span>الحالة</span><strong id="state">جاهز</strong></div>
+      </div>
+      <div class="arena" id="arena" aria-label="منطقة الأهداف الافتراضية">
+        <div class="arena-hint" id="hint">اضغط «ابدأ الجولة» لبدء التحدّي</div>
+      </div>
+      <div class="controls">
+        <button id="start" type="button">ابدأ الجولة</button>
+        <button id="reset" class="secondary" type="button">إعادة ضبط</button>
+      </div>
+      <p class="note">هذه نسخة متصفح تجريبية بأهداف ضوئية افتراضية فقط، وليست نسخة واقع معزز بالكاميرا.</p>
+    </section>
+
+    <footer>ميدان AR <span>© 2026</span></footer>
+  </main>
+</body>
+</html>
