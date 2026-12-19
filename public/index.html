@@ -1,55 +1,62 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07131d">
-  <meta name="description" content="ميدان AR — تجربة تفاعلية تجريبية للأهداف الضوئية الافتراضية.">
-  <title>ميدان AR</title>
-  <link rel="stylesheet" href="/style.css">
-  <script src="/app.js" defer></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07111e">
+<meta name="description" content="ميدان AR — لوبي تجريبي وإنشاء ميادين محفوظة."><title>ميدان AR</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
 </head>
 <body>
-  <main class="shell">
-    <header class="topbar">
-      <a class="brand" href="/" aria-label="ميدان">
-        <span class="brand-mark">م</span>
-        <span>ميدان <small>AR</small></span>
-      </a>
-      <span class="status"><i></i> نسخة تجريبية</span>
-    </header>
+<div class="glow glow-a"></div><div class="glow glow-b"></div>
+<header class="topbar wrap">
+  <a class="brand" href="#"><span class="brand-symbol">م</span><span>ميدان <b>AR</b></span></a>
+  <div class="top-actions"><span class="wallet">◆ <b>250</b></span><span class="wallet">◉ <b>12,500</b></span><button class="icon-btn" id="settings" aria-label="الإعدادات">⚙</button></div>
+</header>
+<main class="wrap">
+  <section class="welcome">
+    <div class="player"><div class="avatar">ع</div><div><b>مرحباً، عمر</b><small>المستوى ١ · مستكشف الميادين</small><div class="xp"><i></i></div></div></div>
+    <div class="welcome-copy"><span class="eyebrow">عالمك بين يديك</span><h1>اختر مغامرتك<br><em>وابنِ ميدانك.</em></h1><p>ابدأ من اللوبي، جهّز ميدانك، ثم ادخل التحدّي وقت ما تكون مستعدًا.</p></div>
+    <div class="holo-scene"><div class="ring"></div><div class="island"><span class="tower">⌂</span><span class="crystal">✦</span><span class="tree">♠</span><span class="flag">⚑</span></div><div class="scene-label">ميدان الاستكشاف <small>معاينة ثلاثية الأبعاد تجريبية</small></div></div>
+  </section>
 
-    <section class="hero">
-      <div class="eyebrow">تجربة تفاعلية جديدة</div>
-      <h1>استعد للتحدّي<br><em>في ميدانك</em></h1>
-      <p>اختبر سرعتك وتركيزك في تحدّي الأهداف الضوئية الافتراضية.</p>
-      <a class="start-link" href="#challenge">ابدأ التجربة <span>←</span></a>
-    </section>
+  <section class="quick-actions">
+    <button class="mode-card multiplayer" data-view="play"><span class="mode-icon">✧</span><span><b>لعب جماعي</b><small>جهّز غرفة مع أصدقائك</small></span><strong>‹</strong></button>
+    <button class="mode-card solo" data-view="play"><span class="mode-icon">◈</span><span><b>لعب فردي</b><small>تحدّ نفسك على ميدانك</small></span><strong>‹</strong></button>
+  </section>
 
-    <section class="challenge" id="challenge" aria-labelledby="challenge-title">
-      <div class="section-head">
-        <div>
-          <span class="eyebrow">التحدّي الأول</span>
-          <h2 id="challenge-title">اجمع الأهداف</h2>
-        </div>
-        <span class="round-tag">30 ثانية</span>
-      </div>
-      <div class="stats">
-        <div><span>النقاط</span><strong id="score">0</strong></div>
-        <div><span>الوقت</span><strong id="time">30</strong></div>
-        <div><span>الحالة</span><strong id="state">جاهز</strong></div>
-      </div>
-      <div class="arena" id="arena" aria-label="منطقة الأهداف الافتراضية">
-        <div class="arena-hint" id="hint">اضغط «ابدأ الجولة» لبدء التحدّي</div>
-      </div>
-      <div class="controls">
-        <button id="start" type="button">ابدأ الجولة</button>
-        <button id="reset" class="secondary" type="button">إعادة ضبط</button>
-      </div>
-      <p class="note">هذه نسخة متصفح تجريبية بأهداف ضوئية افتراضية فقط، وليست نسخة واقع معزز بالكاميرا.</p>
-    </section>
+  <section class="section-block">
+    <div class="section-title"><div><span class="eyebrow">اصنع تجربتك</span><h2>ماذا تريد أن تفعل؟</h2></div></div>
+    <nav class="feature-nav">
+      <button class="feature active" data-view="create"><span>✣</span><b>إنشاء ميدان</b></button>
+      <button class="feature" data-view="saved"><span>▱</span><b>الميادين المحفوظة</b></button>
+      <button class="feature" data-view="discover"><span>⌖</span><b>استكشاف</b></button>
+      <button class="feature" data-view="profile"><span>♙</span><b>شخصيتي</b></button>
+    </nav>
+  </section>
 
-    <footer>ميدان AR <span>© 2026</span></footer>
-  </main>
-</body>
-</html>
+  <section class="panel" id="view-create">
+    <div class="panel-head"><div><span class="eyebrow">محرّر الميادين</span><h2>أنشئ ميدانك الخاص</h2><p>سمّه واختر أجواءه، ثم احفظه لتعود إليه لاحقًا.</p></div><span class="ai-chip">✦ مساعد تصميم ذكي تجريبي</span></div>
+    <form id="map-form" class="map-form">
+      <label>اسم الميدان<input id="map-name" maxlength="32" placeholder="مثلاً: جزيرة الغموض" required></label>
+      <label>نوع البيئة<select id="map-theme"><option value="desert">الصحراء الذهبية</option><option value="neon">مدينة النيون</option><option value="forest">الغابة المضيئة</option><option value="ice">وادي الجليد</option></select></label>
+      <label class="wide">وصف فكرتك للمساعد<textarea id="map-prompt" rows="2" maxlength="180" placeholder="مثلاً: ميدان واسع فيه أطلال قديمة وثلاث مناطق لجمع البلورات"></textarea></label>
+      <div class="form-actions"><button class="primary" type="submit">✦ إنشاء وحفظ الميدان</button><button class="ghost" id="suggest" type="button">اقترح فكرة</button></div>
+    </form>
+    <p class="fineprint">الحفظ يعمل على هذا الجهاز في النسخة التجريبية. إنشاء الخرائط بالذكاء الاصطناعي السحابي والمزامنة بين الأجهزة غير مفعّلين بعد.</p>
+  </section>
+
+  <section class="panel hidden" id="view-saved"><div class="panel-head"><div><span class="eyebrow">مكتبتك</span><h2>الميادين المحفوظة</h2><p>ميادينك تبقى محفوظة على هذا الجهاز.</p></div></div><div class="map-grid" id="saved-list"></div></section>
+  <section class="panel hidden" id="view-discover"><div class="panel-head"><div><span class="eyebrow">اختر وجهتك</span><h2>استكشف الميادين</h2><p>جرّب نماذج جاهزة قبل إنشاء ميدانك.</p></div></div><div class="map-grid" id="discover-list"></div></section>
+  <section class="panel hidden" id="view-play"><div class="panel-head"><div><span class="eyebrow">منطقة اللعب</span><h2>جهّز جولتك</h2><p>اختر ميدانًا ثم ابدأ عندما تكون مستعدًا.</p></div></div><div class="selected-map" id="selected-map"></div><div class="play-settings"><label>نمط الجولة<select id="game-mode"><option>جمع البلورات</option><option>تحدّي الوقت</option><option>استكشاف حر</option></select></label><label>مدة الجولة<select id="game-time"><option value="30">30 ثانية</option><option value="60">60 ثانية</option><option value="90">90 ثانية</option></select></label></div><button class="primary" id="launch">ابدأ الجولة</button></section>
+  <section class="panel hidden" id="view-profile"><div class="panel-head"><div><span class="eyebrow">ملف اللاعب</span><h2>عمر · مستكشف الميادين</h2><p>تقدمك في النسخة التجريبية.</p></div></div><div class="profile-stats"><div><b id="maps-count">0</b><small>ميادين محفوظة</small></div><div><b id="best-score">0</b><small>أفضل نتيجة</small></div></div></section>
+
+  <section class="game-panel hidden" id="game">
+    <div class="game-top"><button class="ghost" id="leave">← العودة للوبي</button><span id="game-map-name">ميدانك</span></div>
+    <div class="game-stats"><span>النقاط <b id="score">0</b></span><span>الوقت <b id="time">30</b></span></div>
+    <div class="arena" id="arena"><div class="arena-hint" id="hint">اضغط ابدأ الجولة عندما تكون جاهزًا</div></div>
+    <div class="form-actions"><button class="primary" id="start">ابدأ الجولة</button><button class="ghost" id="reset">إعادة الجولة</button></div>
+    <p class="fineprint">تحدّي أهداف افتراضية للتجربة فقط؛ لا يستخدم الكاميرا أو عناصر واقع معزز حقيقية.</p>
+  </section>
+  <footer><span>ميدان AR</span><span>نسخة اختبار مبكرة · 2026</span></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body></html>
